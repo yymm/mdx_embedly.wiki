@@ -1,6 +1,6 @@
 Welcome to the mdx_embedly wiki!
 
-# How to Upload PyPi
+# How to Upload PyPI
 
 ```
 $ pip install wheel twine
